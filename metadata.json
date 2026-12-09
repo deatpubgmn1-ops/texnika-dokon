@@ -1,0 +1,6 @@
+{
+  "name": "TexnoUy — Zamonaviy Maishiy Texnika Do'koni",
+  "description": "O'zbekistondagi ishonchli maishiy texnika va elektronika do'koni. 0-0-12 muddatli to'lov, rasmiy kafolat va bepul yetkazib berish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
